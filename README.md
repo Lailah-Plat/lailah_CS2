@@ -18,3 +18,8 @@ View your app in AI Studio: https://ai.studio/apps/b9d088e0-8c09-4835-a2b4-c44ae
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+
+## Lailah reference documentation
+
+[الدليل الموحد للقرارات والمراجع وضوابط التطوير والجوال](docs/README.md)
